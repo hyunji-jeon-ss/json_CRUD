@@ -1,0 +1,20 @@
+# Visual Studio / MSBuild 빌드 산출물
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.log
+*.tlog
+*.recipe
+*.idb
+.vs/
+
+# 사용자별 설정 파일
+*.vcxproj.user
+
+# 런타임에 생성되는 데이터 파일
+data.json
