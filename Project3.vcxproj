@@ -149,9 +149,6 @@
 
   <ItemGroup>
     <ClCompile Include="CrudApp.cpp" />
-    <ClCompile Include="JsonExample.cpp">
-      <ExcludedFromBuild>true</ExcludedFromBuild>
-    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Json.h" />

@@ -7,7 +7,6 @@ JSON 파일로 데이터를 관리하는 CRUD(Create, Read, Update, Delete) 콘�
 | 파일 | 설명 |
 |---|---|
 | `Json.h` | JSON 파싱/직렬화/파일 입출력을 지원하는 헤더 온리 라이브러리 |
-| `JsonExample.cpp` | `Json.h` 사용 예제 (PoC) |
 | `CrudApp.cpp` | 회원 데이터 CRUD 콘솔 애플리케이션 |
 | `data.json` | 회원 데이터가 저장되는 파일 (최초 실행 시 자동 생성) |
 
